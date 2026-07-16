@@ -1,2 +1,1 @@
-# php-notes-app
-This is a basic note taking apk using php
+THis is a pdf reader specifically designed to read books for book lovers. 
